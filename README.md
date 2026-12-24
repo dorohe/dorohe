@@ -1,5 +1,5 @@
 <div align="center">
- <br><img src="https://files.catbox.moe/znkezr.png" width="400px">
+ <br><img src="https://files.catbox.moe/znkezr.png" width="300px">
 <i><br>20+⠀⠀interact⠀ only.</i>
  <br>incest and lolisho dni,
  <br>i⠀ block⠀ freely⠀ ^.^</samp></i>
